@@ -1,0 +1,48 @@
+RELATÓRIO - Gerenciamento de Memória com Paginação
+
+Este programa simula o gerenciamento de memória usando paginação, com os seguintes recursos principais:
+
+1. Configurações Dinâmicas
+   - O usuário pode configurar o tamanho da memória física, o tamanho de página/quadro e o tamanho máximo de um processo.
+
+2. Memória Física e Lógica
+   - A memória física é representada por um vetor de bytes.
+   - Cada processo possui sua memória lógica, também representada por um vetor de bytes preenchido com valores aleatórios.
+
+3. Alocação por Paginação
+   - Cada processo é dividido em páginas.
+   - Páginas são alocadas em quadros disponíveis da memória física.
+   - Um vetor de bits (`quadros_livres[]`) é usado para gerenciar quais quadros estão livres.
+
+4. Tabela de Páginas
+   - Cada processo possui uma tabela de páginas que mapeia páginas → quadros.
+
+5. Interface via Linha de Comando
+   - Menu com opções de visualizar memória, criar processo e exibir tabela de páginas.
+
+6. Limitações
+   - Até 10 processos podem ser criados.
+   - Não há remoção de processos ou substituição de páginas, conforme especificado no enunciado.
+
+Autores: Arthur da Cunha Lemes Maciel, Jonathan Moraes Pereira
+
+
+INSTRUCOES
+
+INSTRUÇÕES DE COMPILAÇÃO E EXECUÇÃO
+
+Requisitos:
+- Compilador C (gcc)
+- Terminal ou prompt de comando
+
+Passos:
+
+1. Acesse a pasta do código atraves do terminal
+
+2. Compile o código:
+   gcc main.c -o main
+
+3. Execute o programa:
+   ./main     (Linux/Mac)
+   .\main.exe   (Windows)
+

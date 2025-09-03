@@ -1,0 +1,66 @@
+TESTES
+
+Configuração inicial:
+- Memória física: 64 bytes
+- Página: 8 bytes
+- Tamanho máximo de processo: 32 bytes
+
+-------------------------------------------------
+
+Teste 1: Criar processo de 20 bytes (ID: 1)
+
+Entrada:
+2
+1
+20
+
+Saída esperada:
+Processo 1 criado com sucesso.
+
+-------------------------------------------------
+
+Teste 2: Visualizar memória
+
+Entrada:
+1
+
+Saída:
+Memoria livre: 62.50%
+[Mostra os primeiros 3 quadros ocupados, os demais livres]
+
+-------------------------------------------------
+
+Teste 3: Visualizar tabela de páginas do processo 1
+
+Entrada:
+3
+1
+
+Saída esperada:
+Processo 1 (20 bytes, 3 paginas)
+Pagina 0 -> Quadro X
+Pagina 1 -> Quadro Y
+Pagina 2 -> Quadro Z
+
+(X, Y, Z variam conforme alocação)
+
+-------------------------------------------------
+
+Teste 4: Criar processo maior que o permitido
+
+Entrada:
+2
+2
+40
+
+Saída esperada:
+Erro: processo maior que o permitido (32 bytes).
+
+-------------------------------------------------
+
+Teste 5: Criar processo sem memória suficiente
+
+Criar processos até esgotar os quadros, então tentar mais um.
+
+Saída esperada:
+Erro: memoria insuficiente (X quadros livres, Y necessarios).
